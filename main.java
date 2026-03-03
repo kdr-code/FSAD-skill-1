@@ -2,5 +2,8 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello, welcome to Skill 1 Exp!");
+        //another print to version 2 changes made
+        System.out.println("This is version 2 of the code.");
+
     }
 }
