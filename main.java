@@ -4,6 +4,8 @@ public class Main {
         System.out.println("Hello, welcome to Skill 1 Exp!");
         //another print to version 2 changes made
         System.out.println("This is version 2 of the code.");
+        //print version 3 bug fix
+        System.out.println("This is version 3 with bug fixes.");
 
     }
 }
